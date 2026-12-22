@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confiabilidade Industrial</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1220; --panel:#121d2e; --line:#263650; --text:#e5edf7; --muted:#96a7bc; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:Segoe UI,Arial,sans-serif; }
+    main { max-width:1400px; margin:auto; padding:32px; }
+    h1 { margin-bottom:6px; } .muted { color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:24px 0; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px; }
+    .card strong { display:block; font-size:28px; margin-top:8px; }
+    table { width:100%; border-collapse:collapse; background:var(--panel); }
+    th,td { border:1px solid var(--line); padding:10px; text-align:left; }
+    th { background:#18283d; } tr:nth-child(even) { background:#101a29; }
+    .badge { border-radius:999px; padding:4px 8px; font-size:12px; }
+    .baixo { background:#166534; } .moderado { background:#854d0e; }
+    .alto { background:#9a3412; } .critico { background:#991b1b; }
+  </style>
+</head>
+<body><main>
+  <h1>Painel de Confiabilidade Industrial</h1>
+  <p class="muted">Monitoramento deterministico de ativos e risco de parada nao planejada</p>
+  <section class="cards">
+    <article class="card">OEE medio<strong>78.00%</strong></article>
+    <article class="card">MTBF medio<strong>220.37 h</strong></article>
+    <article class="card">MTTR medio<strong>11.36 h</strong></article>
+    <article class="card">Risco alto/critico<strong>1</strong></article>
+  </section>
+  <table><thead><tr><th>Ativo</th><th>ID</th><th>OEE</th><th>MTBF</th><th>MTTR</th><th>Temperatura</th><th>Vibracao</th><th>Risco</th><th>Score</th></tr></thead>
+  <tbody><tr><td>Linha de envase</td><td>AST-001</td><td>89.76%</td><td>168.72 h</td><td>6.37 h</td><td>46.22 C</td><td>5.94 mm/s</td><td><span class="badge moderado">MODERADO</span></td><td>49.12</td></tr><tr><td>Extrusora</td><td>AST-002</td><td>72.17%</td><td>97.06 h</td><td>3.14 h</td><td>156.51 C</td><td>4.99 mm/s</td><td><span class="badge moderado">MODERADO</span></td><td>40.57</td></tr><tr><td>Caldeira a vapor</td><td>AST-003</td><td>81.57%</td><td>209.69 h</td><td>14.06 h</td><td>154.59 C</td><td>4.97 mm/s</td><td><span class="badge moderado">MODERADO</span></td><td>39.06</td></tr><tr><td>Compressor centrifugo</td><td>AST-004</td><td>76.56%</td><td>230.16 h</td><td>12.36 h</td><td>66.74 C</td><td>6.99 mm/s</td><td><span class="badge moderado">MODERADO</span></td><td>38.04</td></tr><tr><td>Chiller industrial</td><td>AST-005</td><td>80.89%</td><td>361.38 h</td><td>15.73 h</td><td>39.49 C</td><td>4.83 mm/s</td><td><span class="badge baixo">BAIXO</span></td><td>32.50</td></tr><tr><td>Paletizador robotico</td><td>AST-006</td><td>80.41%</td><td>358.21 h</td><td>17.56 h</td><td>44.95 C</td><td>4.31 mm/s</td><td><span class="badge moderado">MODERADO</span></td><td>35.05</td></tr><tr><td>Bomba centrifuga</td><td>AST-007</td><td>65.20%</td><td>207.56 h</td><td>14.93 h</td><td>66.33 C</td><td>7.59 mm/s</td><td><span class="badge alto">ALTO</span></td><td>66.34</td></tr><tr><td>Reator de mistura</td><td>AST-008</td><td>77.43%</td><td>130.21 h</td><td>6.71 h</td><td>84.31 C</td><td>5.00 mm/s</td><td><span class="badge moderado">MODERADO</span></td><td>41.73</td></tr></tbody></table>
+</main></body></html>
